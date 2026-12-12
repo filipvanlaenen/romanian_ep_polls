@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/romanian_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Fri, 20 Nov 2026 22:02:34 +0100</pubDate>
+    <pubDate>Sat, 12 Dec 2026 14:36:03 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by ARP, 4–6 December 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Alianța pentru Unirea Românilor (ECR): 13–16 seats&lt;/li&gt;&lt;li&gt;Partidul S.O.S. România (NI): 0–2 seats&lt;/li&gt;&lt;li&gt;Uniunea Salvați România (RE): 3–5 seats&lt;/li&gt;&lt;li&gt;Partidul Social Democrat (S&amp;amp;D): 7–9 seats&lt;/li&gt;&lt;li&gt;Partidul Oamenilor Tineri (ECR): 0 seats&lt;/li&gt;&lt;li&gt;Uniunea Democrată Maghiară din România (EPP): 0–2 seats&lt;/li&gt;&lt;li&gt;Sănătate, Educație, Natură, Sustenabilitate (Greens/EFA): 0 seats&lt;/li&gt;&lt;li&gt;Partidul Mișcarea Populară (EPP): 0 seats&lt;/li&gt;&lt;li&gt;Partidul Național Liberal (EPP): 6–8 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP-seats.png"
+        length="252448"
+        type="image/png"/>
+      <pubDate>Sat, 12 Dec 2026 14:36:03 +0100</pubDate>
+      <dc:date>2026-12-12T14:36:03.069375+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by ARP, 4–6 December 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP-coalitions-seats.png"
+        length="185823"
+        type="image/png"/>
+      <pubDate>Sat, 12 Dec 2026 14:36:03 +0100</pubDate>
+      <dc:date>2026-12-12T14:36:03.069375+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by ARP, 4–6 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Alianța pentru Unirea Românilor (ECR): 33.7–39.6%&lt;/li&gt;&lt;li&gt;Partidul S.O.S. România (NI): 2.8–5.2%&lt;/li&gt;&lt;li&gt;Uniunea Salvați România (RE): 9.5–13.4%&lt;/li&gt;&lt;li&gt;Partidul Social Democrat (S&amp;amp;D): 17.6–22.6%&lt;/li&gt;&lt;li&gt;Partidul Oamenilor Tineri (ECR): 1.7–3.7%&lt;/li&gt;&lt;li&gt;Uniunea Democrată Maghiară din România (EPP): 3.4–6.0%&lt;/li&gt;&lt;li&gt;Sănătate, Educație, Natură, Sustenabilitate (Greens/EFA): 1.5–3.4%&lt;/li&gt;&lt;li&gt;Partidul Mișcarea Populară (EPP): 0.3–1.4%&lt;/li&gt;&lt;li&gt;Partidul Național Liberal (EPP): 15.7–20.5%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/romanian_ep_polls/2026-12-06-ARP.png"
+        length="318596"
+        type="image/png"/>
+      <pubDate>Sat, 12 Dec 2026 14:36:03 +0100</pubDate>
+      <dc:date>2026-12-12T14:36:03.069375+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by INSCOP for Informat.ro, 26 October–2 November 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/romanian_ep_polls/2026-11-02-INSCOP.html#seats</link>
@@ -399,6 +429,6 @@
       <pubDate>Sat, 27 Jun 2026 15:50:00 +0200</pubDate>
       <dc:date>2026-06-27T15:50:00.550259+02:00</dc:date>
     </item>
-    <dc:date>2026-11-20T22:02:34.179049+01:00</dc:date>
+    <dc:date>2026-12-12T14:36:03.069375+01:00</dc:date>
   </channel>
 </rss>
