@@ -15,8 +15,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 15.0% | 13.6–16.5% | 13.2–17.0% | 12.9–17.4% | 12.3–18.1% |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 18.0% | 16.5–19.6% | 16.1–20.1% | 15.7–20.5% | 15.0–21.3% |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 15.1% | 13.9–16.5% | 13.5–16.9% | 13.2–17.3% | 12.6–18.0% |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 16.0% | N/A | N/A | N/A | N/A |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 15.0% | N/A | N/A | N/A | N/A |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 16.0% | 14.6–17.5% | 14.3–18.0% | 13.9–18.3% | 13.3–19.1% |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 15.0% | 13.6–16.5% | 13.2–17.0% | 12.9–17.4% | 12.3–18.1% |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 18.0% | N/A | N/A | N/A | N/A |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 16.0% | N/A | N/A | N/A | N/A |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 16.3% | N/A | N/A | N/A | N/A |
@@ -113,8 +113,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 6 | 5–6 | 5–6 | 5–7 | 4–7 |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 7 | 6–8 | 6–8 | 6–8 | 5–8 |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 6 | 5–6 | 5–6 | 5–6 | 5–7 |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS |  |  |  |  |  |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 6 | 5–7 | 5–7 | 5–7 | 5–7 |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 5 | 5–6 | 5–6 | 5–6 | 4–7 |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS |  |  |  |  |  |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
@@ -179,8 +179,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0.7% | 100% |  |
-| 5 | 25% | 99.3% |  |
-| 6 | 53% | 74% | Median |
+| 5 | 24% | 99.3% |  |
+| 6 | 54% | 75% | Median |
 | 7 | 18% | 21% |  |
 | 8 | 3% | 3% |  |
 | 9 | 0% | 0% |  |

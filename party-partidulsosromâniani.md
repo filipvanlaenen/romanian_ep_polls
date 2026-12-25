@@ -15,8 +15,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 1.0% | 0.7–1.5% | 0.6–1.7% | 0.5–1.8% | 0.4–2.1% |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 3.8% | 3.1–4.7% | 2.9–5.0% | 2.8–5.2% | 2.5–5.6% |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 2.1% | 1.6–2.7% | 1.5–2.9% | 1.4–3.1% | 1.2–3.4% |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 2.0% | N/A | N/A | N/A | N/A |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 2.0% | N/A | N/A | N/A | N/A |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 2.0% | 1.5–2.6% | 1.4–2.8% | 1.3–3.0% | 1.1–3.4% |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 2.0% | 1.5–2.7% | 1.4–2.9% | 1.3–3.1% | 1.1–3.4% |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 3.0% | N/A | N/A | N/A | N/A |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 3.0% | N/A | N/A | N/A | N/A |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 2.7% | N/A | N/A | N/A | N/A |
@@ -97,8 +97,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 0 | 0 | 0 | 0 | 0 |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 0 | 0 | 0–1 | 0–2 | 0–2 |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 0 | 0 | 0 | 0 | 0 |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS |  |  |  |  |  |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 0 | 0 | 0 | 0 | 0 |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 0 | 0 | 0 | 0 | 0 |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS |  |  |  |  |  |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |

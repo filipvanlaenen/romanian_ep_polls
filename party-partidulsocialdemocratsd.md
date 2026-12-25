@@ -15,8 +15,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 25.0% | 23.3–26.8% | 22.8–27.3% | 22.4–27.8% | 21.6–28.7% |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 20.0% | 18.4–21.7% | 18.0–22.2% | 17.6–22.6% | 16.9–23.4% |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 24.6% | 23.0–26.2% | 22.6–26.7% | 22.2–27.1% | 21.5–27.9% |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 26.0% | N/A | N/A | N/A | N/A |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 26.0% | N/A | N/A | N/A | N/A |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 26.0% | 24.4–27.8% | 23.9–28.3% | 23.5–28.7% | 22.7–29.6% |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 26.0% | 24.3–27.8% | 23.8–28.4% | 23.4–28.8% | 22.6–29.7% |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 25.0% | N/A | N/A | N/A | N/A |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 23.0% | N/A | N/A | N/A | N/A |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 18.7% | N/A | N/A | N/A | N/A |
@@ -115,13 +115,13 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 9 | 7–10 | 7–10 | 7–11 | 6–11 |
+| N/A | [Poll Average](average.html) | 9 | 7–10 | 7–11 | 7–11 | 6–11 |
 | [5–17 December 2026](2026-12-17-CURS.html) | CURS | 10 | 9–10 | 9–11 | 9–11 | 8–11 |
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 9 | 9–10 | 9–11 | 8–11 | 8–11 |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 7 | 7–8 | 7–8 | 6–9 | 6–9 |
-| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 10 | 9–10 | 9–10 | 8–10 | 8–11 |
-| [22–27 October 2026](2026-10-27-CURS.html) | CURS |  |  |  |  |  |
-| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 9 | 9–10 | 9–10 | 8–11 | 8–11 |
+| [22–27 October 2026](2026-10-27-CURS.html) | CURS | 10 | 9–11 | 9–11 | 9–11 | 8–12 |
+| [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 10 | 9–11 | 9–11 | 9–11 | 8–11 |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS |  |  |  |  |  |
 | [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
@@ -190,8 +190,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 6 | 0.7% | 100% |  |
 | 7 | 12% | 99.3% |  |
 | 8 | 13% | 87% |  |
-| 9 | 31% | 74% | Median |
-| 10 | 38% | 43% |  |
+| 9 | 33% | 74% | Median |
+| 10 | 35% | 41% |  |
 | 11 | 5% | 5% |  |
 | 12 | 0.1% | 0.1% |  |
 | 13 | 0% | 0% |  |
