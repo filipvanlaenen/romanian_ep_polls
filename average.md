@@ -13,7 +13,7 @@ The table below lists the polls on which the average is based. They are the most
 | [5–17 December 2026](2026-12-17-CURS.html) | CURS | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | 23–28% <br> 9–11 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 7–11% <br> 3–4 | N/A <br> N/A | 14–18% <br> 5–7 | 4–6% <br> 0–2 | N/A <br> N/A | 30–36% <br> 12–14 | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 3–5% <br> 0–2 |
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | 22–28% <br> 8–11 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | 8–12% <br> 3–4 | 1–2% <br> 0 | 13–17% <br> 5–7 | 4–7% <br> 0–2 | N/A <br> N/A | 32–38% <br> 12–15 | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 0 | 18–23% <br> 6–9 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 9–13% <br> 3–5 | 0–1% <br> 0 | 16–21% <br> 6–8 | 3–6% <br> 0–2 | N/A <br> N/A | 34–40% <br> 13–16 | N/A <br> N/A | 2–4% <br> 0 | 3–5% <br> 0–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
-| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | 22–27% <br> 8–10 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 10–14% <br> 4–5 | N/A <br> N/A | 13–17% <br> 5–6 | 3–5% <br> 0–1 | N/A <br> N/A | 32–37% <br> 12–15 | N/A <br> N/A | 1–3% <br> 0 | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
+| [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | 22–27% <br> 8–11 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 10–14% <br> 4–5 | N/A <br> N/A | 13–17% <br> 5–6 | 3–5% <br> 0–2 | N/A <br> N/A | 32–37% <br> 12–15 | N/A <br> N/A | 1–3% <br> 0 | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 
 Only polls for which at least the sample size has been published are included in the table above.
@@ -347,7 +347,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#alianța-aer-pentru-românia-(greens/efa)">Alianța AER pentru România (Greens/EFA)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partidul-ecologist-român-(greens/efa)">Partidul Ecologist Român (Greens/EFA)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#sănătate,-educație,-natură,-sustenabilitate-(greens/efa)">Sănătate, Educație, Natură, Sustenabilitate (Greens/EFA)</a> | 0 | 0 | 0 |0 | 0 | 0 |
-| <a href="#partidul-social-democrat-(s&d)">Partidul Social Democrat (S&D)</a> | 0 | 9 | 7–10 |7–10 | 7–11 | 6–11 |
+| <a href="#partidul-social-democrat-(s&d)">Partidul Social Democrat (S&D)</a> | 0 | 9 | 7–10 |7–11 | 7–11 | 6–11 |
 | <a href="#pro-românia-(s&d)">PRO România (S&D)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partidul-umanist-social-liberal-(s&d)">Partidul Umanist Social Liberal (S&D)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#alianța-2020-usr-plus-(re)">Alianța 2020 USR-PLUS (RE)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
@@ -413,8 +413,8 @@ Only polls for which at least the sample size has been published are included in
 | 6 | 0.7% | 100% |  |
 | 7 | 12% | 99.3% |  |
 | 8 | 13% | 87% |  |
-| 9 | 31% | 74% | Median |
-| 10 | 38% | 43% |  |
+| 9 | 33% | 74% | Median |
+| 10 | 35% | 41% |  |
 | 11 | 5% | 5% |  |
 | 12 | 0.1% | 0.1% |  |
 | 13 | 0% | 0% |  |
@@ -475,8 +475,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0.6% | 100% |  |
 | 3 | 35% | 99.4% |  |
-| 4 | 54% | 64% | Median |
-| 5 | 10% | 10% |  |
+| 4 | 53% | 64% | Median |
+| 5 | 11% | 11% |  |
 | 6 | 0.1% | 0.1% |  |
 | 7 | 0% | 0% |  |
 
@@ -503,8 +503,8 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0.7% | 100% |  |
-| 5 | 25% | 99.3% |  |
-| 6 | 53% | 74% | Median |
+| 5 | 24% | 99.3% |  |
+| 6 | 54% | 75% | Median |
 | 7 | 18% | 21% |  |
 | 8 | 3% | 3% |  |
 | 9 | 0% | 0% |  |
@@ -517,8 +517,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 67% | 100% | Last Result, Median |
-| 1 | 1.4% | 33% |  |
+| 0 | 66% | 100% | Last Result, Median |
+| 1 | 2% | 34% |  |
 | 2 | 32% | 32% |  |
 | 3 | 0% | 0% |  |
 
@@ -547,11 +547,11 @@ Only polls for which at least the sample size has been published are included in
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 0.4% | 100% |  |
+| 11 | 0.3% | 100% |  |
 | 12 | 8% | 99.6% |  |
 | 13 | 43% | 92% | Median |
 | 14 | 40% | 49% |  |
-| 15 | 7% | 8% |  |
+| 15 | 7% | 9% |  |
 | 16 | 2% | 2% |  |
 | 17 | 0% | 0% | Majority |
 
@@ -625,7 +625,7 @@ Only polls for which at least the sample size has been published are included in
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Alianța pentru Unirea Românilor (ECR) – Partidul Național Conservator Român (ECR) – Partidul Oamenilor Tineri (ECR) | 0 | 13 | 0% | 13–14 | 12–15 | 12–15 | 12–16 |
-| PRO România (S&D) – Partidul Social Democrat (S&D) – Partidul Umanist Social Liberal (S&D) | 0 | 9 | 0% | 7–10 | 7–10 | 7–11 | 6–11 |
+| PRO România (S&D) – Partidul Social Democrat (S&D) – Partidul Umanist Social Liberal (S&D) | 0 | 9 | 0% | 7–10 | 7–11 | 7–11 | 6–11 |
 | Forța Dreptei (EPP) – Partidul Mișcarea Populară (EPP) – Partidul Național Liberal (EPP) – Uniunea Democrată Maghiară din România (EPP) | 0 | 6 | 0% | 5–8 | 5–8 | 5–9 | 5–9 |
 | Alianța 2020 USR-PLUS (RE) – Dreptate și Respect în Europa Pentru Toți (RE) – Partidul Libertății, Unității și Solidarității (RE) – Reînnoim Proiectul European al României (RE) – Uniunea Salvați România (RE) | 0 | 4 | 0% | 3–5 | 3–5 | 3–5 | 2–5 |
 | Alianța AER pentru România (Greens/EFA) – Partidul Ecologist Român (Greens/EFA) – Partidul Verde (Greens/EFA) – Sănătate, Educație, Natură, Sustenabilitate (Greens/EFA) | 0 | 0 | 0% | 0 | 0 | 0 | 0 |
@@ -649,11 +649,11 @@ Only polls for which at least the sample size has been published are included in
 | 8 | 0% | 100% |  |
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
-| 11 | 0.4% | 100% |  |
+| 11 | 0.3% | 100% |  |
 | 12 | 8% | 99.6% |  |
 | 13 | 43% | 92% | Median |
 | 14 | 40% | 49% |  |
-| 15 | 7% | 8% |  |
+| 15 | 7% | 9% |  |
 | 16 | 2% | 2% |  |
 | 17 | 0% | 0% | Majority |
 
@@ -672,8 +672,8 @@ Only polls for which at least the sample size has been published are included in
 | 6 | 0.7% | 100% |  |
 | 7 | 12% | 99.3% |  |
 | 8 | 13% | 87% |  |
-| 9 | 31% | 74% | Median |
-| 10 | 38% | 43% |  |
+| 9 | 33% | 74% | Median |
+| 10 | 35% | 41% |  |
 | 11 | 5% | 5% |  |
 | 12 | 0.1% | 0.1% |  |
 | 13 | 0% | 0% |  |
@@ -689,8 +689,8 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 0.1% | 100% |  |
-| 5 | 15% | 99.9% |  |
-| 6 | 37% | 85% | Median |
+| 5 | 13% | 99.9% |  |
+| 6 | 37% | 86% | Median |
 | 7 | 25% | 49% |  |
 | 8 | 19% | 24% |  |
 | 9 | 4% | 5% |  |
@@ -707,8 +707,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0.6% | 100% |  |
 | 3 | 35% | 99.4% |  |
-| 4 | 54% | 64% | Median |
-| 5 | 10% | 10% |  |
+| 4 | 53% | 64% | Median |
+| 5 | 11% | 11% |  |
 | 6 | 0.1% | 0.1% |  |
 | 7 | 0% | 0% |  |
 
@@ -746,6 +746,6 @@ Only polls for which at least the sample size has been published are included in
 ## Technical Information
 
 + **Number of polls included in this average:** 4
-+ **Lowest number of simulations done in a poll included in this average:** 262,144
-+ **Total number of simulations done in the polls included in this average:** 3,407,872
++ **Lowest number of simulations done in a poll included in this average:** 1,048,576
++ **Total number of simulations done in the polls included in this average:** 4,194,304
 + **Error estimate:** 1.72%
