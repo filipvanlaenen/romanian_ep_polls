@@ -11,23 +11,25 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 2.2% | 1.6–3.0% | 1.4–3.3% | 1.3–3.5% | 1.1–3.9% |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 0.0% | N/A | N/A | N/A | N/A |
+| [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde | 0.0% | N/A | N/A | N/A | N/A |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 2.5% | 2.0–3.3% | 1.8–3.5% | 1.7–3.7% | 1.5–4.1% |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 1.8% | 1.4–2.5% | 1.3–2.6% | 1.2–2.8% | 1.0–3.1% |
 | [22–27 October 2026](2026-10-27-CURS.html) | CURS | 0.0% | N/A | N/A | N/A | N/A |
 | [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde | 0.0% | N/A | N/A | N/A | N/A |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS | 0.0% | N/A | N/A | N/A | N/A |
-| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 2.0% | 1.5–2.7% | 1.4–2.8% | 1.3–3.0% | 1.1–3.4% |
-| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 2.7% | 2.2–3.5% | 2.0–3.7% | 1.9–3.9% | 1.7–4.3% |
+| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 2.0% | N/A | N/A | N/A | N/A |
+| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 2.7% | N/A | N/A | N/A | N/A |
 | [14–24 July 2026](2026-07-24-CURS.html) | CURS | 0.0% | N/A | N/A | N/A | N/A |
-| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 1.3% | 1.0–1.7% | 0.9–1.8% | 0.9–2.0% | 0.7–2.2% |
-| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 1.9% | 1.5–2.6% | 1.4–2.7% | 1.2–2.9% | 1.1–3.2% |
+| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 1.3% | N/A | N/A | N/A | N/A |
+| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 1.9% | N/A | N/A | N/A | N/A |
 | [1–14 May 2026](2026-05-14-CURS.html) | CURS | 0.0% | N/A | N/A | N/A | N/A |
 | [28 April–1 May 2026](2026-05-01-CURS.html) | CURS | 2.0% | N/A | N/A | N/A | N/A |
-| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 3.2% | 2.5–4.3% | 2.3–4.6% | 2.1–4.9% | 1.8–5.5% |
+| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 3.2% | N/A | N/A | N/A | N/A |
 | [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro | 3.6% | N/A | N/A | N/A | N/A |
-| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 1.0% | 0.7–1.5% | 0.6–1.7% | 0.5–1.8% | 0.4–2.1% |
+| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 1.0% | N/A | N/A | N/A | N/A |
 | [23–27 March 2026](2026-03-27-CURS.html) | CURS | 3.0% | N/A | N/A | N/A | N/A |
-| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 2.0% | 1.5–2.7% | 1.4–2.9% | 1.3–3.1% | 1.1–3.4% |
+| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 2.0% | N/A | N/A | N/A | N/A |
 | [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro | 3.0% | N/A | N/A | N/A | N/A |
 | [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN | 0.0% | N/A | N/A | N/A | N/A |
 | [14–23 January 2026](2026-01-23-CURS.html) | CURS | 2.0% | N/A | N/A | N/A | N/A |
@@ -89,23 +91,25 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS |  |  |  |  |  |
+| [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP | 0 | 0 | 0 | 0 | 0 |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro | 0 | 0 | 0 | 0 | 0 |
 | [22–27 October 2026](2026-10-27-CURS.html) | CURS |  |  |  |  |  |
 | [21–26 October 2026](2026-10-26-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [16–22 September 2026](2026-09-22-CURS.html) | CURS |  |  |  |  |  |
-| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde | 0 | 0 | 0 | 0 | 0 |
-| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro | 0 | 0 | 0 | 0 | 0 |
+| [12–22 September 2026](2026-09-22-Avangarde.html) | Avangarde |  |  |  |  |  |
+| [1–7 September 2026](2026-09-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
 | [14–24 July 2026](2026-07-24-CURS.html) | CURS |  |  |  |  |  |
-| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP | 0 | 0 | 0 | 0 | 0 |
-| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro | 0 | 0 | 0 | 0 | 0 |
+| [30 June–3 July 2026](2026-07-03-ARP.html) | ARP |  |  |  |  |  |
+| [11–14 May 2026](2026-05-14-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
 | [1–14 May 2026](2026-05-14-CURS.html) | CURS |  |  |  |  |  |
 | [28 April–1 May 2026](2026-05-01-CURS.html) | CURS |  |  |  |  |  |
-| [1–10 April 2026](2026-04-10-ARP.html) | ARP | 0 | 0 | 0 | 0 | 0–2 |
+| [1–10 April 2026](2026-04-10-ARP.html) | ARP |  |  |  |  |  |
 | [1–7 April 2026](2026-04-07-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
-| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol | 0 | 0 | 0 | 0 | 0 |
+| [26 March–4 April 2026](2026-04-04-Sociopol.html) | Sociopol |  |  |  |  |  |
 | [23–27 March 2026](2026-03-27-CURS.html) | CURS |  |  |  |  |  |
-| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde | 0 | 0 | 0 | 0 | 0 |
+| [10–17 March 2026](2026-03-17-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [2–6 March 2026](2026-03-06-INSCOP.html) | INSCOP <br> informat.ro |  |  |  |  |  |
 | [11 February 2026](2026-02-11-ARA.html) | ARA <br> Antena3CNN |  |  |  |  |  |
 | [14–23 January 2026](2026-01-23-CURS.html) | CURS |  |  |  |  |  |
