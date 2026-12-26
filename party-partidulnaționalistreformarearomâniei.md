@@ -92,8 +92,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0–2 | 0–2 |
-| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 0 | 0 | 0 | 0–2 | 0–2 |
+| N/A | [Poll Average](average.html) | 0 | 0 | 0–1 | 0–2 | 0–2 |
+| [5–17 December 2026](2026-12-17-CURS.html) | CURS | 0 | 0 | 0–1 | 0–2 | 0–2 |
 | [9–16 December 2026](2026-12-16-Avangarde.html) | Avangarde |  |  |  |  |  |
 | [4–6 December 2026](2026-12-06-ARP.html) | ARP |  |  |  |  |  |
 | [26 October–2 November 2026](2026-11-02-INSCOP.html) | INSCOP <br> Informat.ro |  |  |  |  |  |
@@ -159,7 +159,7 @@ The following table shows the probability mass function per seat for the [poll a
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 95% | 100% | Last Result, Median |
-| 1 | 0.5% | 5% |  |
+| 1 | 0.6% | 5% |  |
 | 2 | 4% | 4% |  |
 | 3 | 0% | 0% |  |
 

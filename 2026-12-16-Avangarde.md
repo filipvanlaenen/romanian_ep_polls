@@ -35,9 +35,9 @@
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | <a href="#alianța-pentru-unirea-românilor-(ecr)">Alianța pentru Unirea Românilor (ECR)</a> | 0 | 13 | 13–14 |12–15 |12–15 |12–15 |
 | <a href="#partidul-social-democrat-(s&d)">Partidul Social Democrat (S&D)</a> | 0 | 9 | 9–10 |9–11 |8–11 |8–11 |
-| <a href="#partidul-național-liberal-(epp)">Partidul Național Liberal (EPP)</a> | 0 | 6 | 5–6 |5–6 |5–7 |4–7 |
-| <a href="#uniunea-salvați-românia-(re)">Uniunea Salvați România (RE)</a> | 0 | 4 | 3–4 |3–4 |3–4 |3–5 |
-| <a href="#uniunea-democrată-maghiară-din-românia-(epp)">Uniunea Democrată Maghiară din România (EPP)</a> | 0 | 0 | 0–2 |0–2 |0–2 |0–2 |
+| <a href="#partidul-național-liberal-(epp)">Partidul Național Liberal (EPP)</a> | 0 | 6 | 5–6 |5–6 |5–6 |4–7 |
+| <a href="#uniunea-salvați-românia-(re)">Uniunea Salvați România (RE)</a> | 0 | 3 | 3–4 |3–4 |3–4 |3–5 |
+| <a href="#uniunea-democrată-maghiară-din-românia-(epp)">Uniunea Democrată Maghiară din România (EPP)</a> | 0 | 2 | 0–2 |0–2 |0–2 |0–2 |
 | <a href="#sănătate,-educație,-natură,-sustenabilitate-(greens/efa)">Sănătate, Educație, Natură, Sustenabilitate (Greens/EFA)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#reînnoim-proiectul-european-al-româniei-(re)">Reînnoim Proiectul European al României (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#partidul-s.o.s.-românia-(ni)">Partidul S.O.S. România (NI)</a> | 0 | 0 | 0 |0 |0 |0 |
@@ -64,11 +64,11 @@
 | 9 | 0% | 100% |  |
 | 10 | 0% | 100% |  |
 | 11 | 0.1% | 100% |  |
-| 12 | 6% | 99.9% |  |
-| 13 | 52% | 94% | Median |
-| 14 | 35% | 42% |  |
-| 15 | 7% | 7% |  |
-| 16 | 0.1% | 0.1% |  |
+| 12 | 8% | 99.9% |  |
+| 13 | 47% | 92% | Median |
+| 14 | 36% | 45% |  |
+| 15 | 9% | 9% |  |
+| 16 | 0.2% | 0.2% |  |
 | 17 | 0% | 0% | Majority |
 
 ### Partidul Social Democrat (S&D)
@@ -87,11 +87,12 @@
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
-| 8 | 3% | 100% |  |
-| 9 | 48% | 97% | Median |
-| 10 | 40% | 49% |  |
-| 11 | 9% | 9% |  |
-| 12 | 0% | 0% |  |
+| 8 | 4% | 100% |  |
+| 9 | 52% | 96% | Median |
+| 10 | 37% | 44% |  |
+| 11 | 7% | 7% |  |
+| 12 | 0.1% | 0.1% |  |
+| 13 | 0% | 0% |  |
 
 ### Partidul Național Liberal (EPP)
 
@@ -105,10 +106,10 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 2% | 100% |  |
-| 5 | 45% | 98% |  |
-| 6 | 49% | 53% | Median |
-| 7 | 4% | 4% |  |
+| 4 | 1.4% | 100% |  |
+| 5 | 46% | 98.6% |  |
+| 6 | 51% | 53% | Median |
+| 7 | 2% | 2% |  |
 | 8 | 0% | 0% |  |
 
 ### Uniunea Salvați România (RE)
@@ -121,10 +122,10 @@
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 0.3% | 100% |  |
-| 3 | 49% | 99.7% |  |
-| 4 | 50% | 51% | Median |
-| 5 | 0.8% | 0.8% |  |
+| 2 | 0.2% | 100% |  |
+| 3 | 55% | 99.8% | Median |
+| 4 | 44% | 45% |  |
+| 5 | 0.7% | 0.7% |  |
 | 6 | 0% | 0% |  |
 
 ### Uniunea Democrată Maghiară din România (EPP)
@@ -135,9 +136,9 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 51% | 100% | Last Result, Median |
-| 1 | 1.1% | 49% |  |
-| 2 | 47% | 47% |  |
+| 0 | 45% | 100% | Last Result |
+| 1 | 0.8% | 55% |  |
+| 2 | 54% | 54% | Median |
 | 3 | 0.1% | 0.1% |  |
 | 4 | 0% | 0% |  |
 
@@ -222,6 +223,6 @@
 ### Calculations
 
 + **Sample size:** 1000
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 1.51%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 1.30%
 
